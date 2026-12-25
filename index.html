@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Proof reader</title>
+<link rel="stylesheet" href="vendor/katex/katex.min.css"><link rel="stylesheet" href="style.css">
+<script defer src="vendor/katex/katex.js"></script><script defer src="proof.js"></script><script defer src="reader.js"></script></head>
+<body>
+<header><a class="brand" href="#top">Proof reader</a><button id="toggle-context" aria-controls="context" aria-expanded="false">Reading context</button><div class="controls"><label class="file-picker" for="proof-file">Open proof…</label><input id="proof-file" class="file-input" type="file" accept=".json,.js"><button id="collapse">Collapse all</button><button id="expand">Expand all</button></div></header>
+<div class="layout"><aside id="context" aria-label="Reading context" tabindex="0"><div class="context-inner"><h2>Reading context</h2><div id="breadcrumb"></div><h3>Current goal</h3><div id="goal"></div><h3>Dependencies</h3><div id="dependencies"></div></div></aside>
+<main id="top"><div id="file-status" role="status" aria-live="polite">Example proof · proof.js</div><div id="proof"></div></main></div>
+<dialog id="inspection" aria-labelledby="inspection-title"><div class="dialog-head"><h2 id="inspection-title">Inspect prerequisite</h2><button id="close-inspection" autofocus>Close</button></div><div id="inspected" tabindex="0"></div></dialog>
+</body></html>

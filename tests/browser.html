@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Proof reader tests</title>
+<link rel="stylesheet" href="../vendor/katex/katex.min.css"><link rel="stylesheet" href="../style.css">
+<script defer src="../vendor/katex/katex.js"></script><script defer src="../proof.js"></script><script defer src="../reader.js"></script><script defer src="browser.js"></script></head>
+<body>
+<header><strong class="brand">Proof reader tests</strong><button id="toggle-context" aria-controls="context" aria-expanded="false">Reading context</button><div class="controls"><label class="file-picker" for="proof-file">Open proof…</label><input id="proof-file" class="file-input" type="file" accept=".js,.json"><button id="collapse">Collapse all</button><button id="expand">Expand all</button></div></header>
+<div id="file-status" role="status"></div>
+<pre id="results" aria-live="polite"></pre>
+<div class="layout"><aside id="context" tabindex="0"><div id="breadcrumb"></div><div id="goal"></div><div id="dependencies"></div></aside><main><div id="proof"></div></main></div>
+<dialog id="inspection"><div class="dialog-head"><h2>Inspect prerequisite</h2><button id="close-inspection" autofocus>Close</button></div><div id="inspected" tabindex="0"></div></dialog>
+</body></html>
